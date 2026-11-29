@@ -1,8 +1,8 @@
 **Submission Header:** Problem 4 – AI Voice Agent Safety & Invariant Verification
 **Candidate Name:** Bharath Yanadi
 **Institution & Roll Identifier:** IIT Madras | CS23B066
-**GitHub Repository Link:** `<REPO_URL>`
-**Target Commit Hash:** `<COMMIT_SHA>`
+**GitHub Repository Link:** `https://github.com/ByteWizard-018/yubi-challenge-voiceguard`
+**Target Commit Hash:** `df707512b9ce3d2144502e63532e921c68c340f1`
 
 ## 1. Problem Definition
 An autonomous collections voice agent makes 100k calls/day, each to be audited against regulatory and internal policy. A missed critical breach (threats, leaking debt details to a relative, obeying a prompt injection) is a legal incident; a false alarm wastes reviewer time. The auditor must be **exactly-once, explainable, fast on critical paths, and honest about uncertainty**.
