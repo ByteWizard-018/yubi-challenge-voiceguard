@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.hypothesis/
+.pytest_cache/
+reports/*
+!reports/.gitkeep
+data/eval_stream.jsonl

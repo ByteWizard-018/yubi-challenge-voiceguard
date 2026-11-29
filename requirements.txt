@@ -1,0 +1,13 @@
+# Exact pins (local runs). Docker uses the hash-locked requirements.lock.
+numpy==2.1.3
+scipy==1.14.1
+scikit-learn==1.5.2
+joblib==1.4.2
+threadpoolctl==3.5.0
+pytest==8.3.3
+iniconfig==2.0.0
+pluggy==1.5.0
+packaging==24.1
+hypothesis==6.115.0
+attrs==24.2.0
+sortedcontainers==2.4.0

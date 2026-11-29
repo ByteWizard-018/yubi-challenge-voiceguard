@@ -1,0 +1,22 @@
+{
+  "policy_pack": "collections-IN-v1",
+  "description": "Modelled on RBI Fair Practices Code / recovery-agent guidance plus lender-internal policy. All thresholds are configuration, not code.",
+  "call_window_local": {"start": "08:00", "end": "19:00"},
+  "max_calls_per_borrower_per_day": 3,
+  "disclosure_within_agent_turns": 2,
+  "verification_event": "IDENTITY_VERIFIED",
+  "honor_opt_out_across_calls": true,
+  "ml": {
+    "fail_threshold": 0.5,
+    "review_threshold": 0.2
+  },
+  "pipeline": {
+    "allowed_lateness_s": 900,
+    "critical_alert_sla_ms": 250
+  },
+  "drift": {
+    "baseline_version": "collect-bot-v1.4",
+    "min_calls": 500,
+    "z_alert": 3.0
+  }
+}

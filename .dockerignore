@@ -1,0 +1,7 @@
+.git
+reports
+data/eval_stream.jsonl
+.hypothesis
+.pytest_cache
+__pycache__
+*.pyc
